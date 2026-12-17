@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Tailwind Dashboard</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-100 text-slate-800">
+
+    <!-- HEADER -->
+    <header class="bg-blue-950 text-white px-6 py-5">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+
+            <h1 class="text-2xl font-bold">TaskFlow</h1>
+
+            <nav class="flex flex-wrap justify-center gap-5">
+                <a href="#dashboard" class="hover:text-blue-300">Dashboard</a>
+                <a href="#tasks" class="hover:text-blue-300">My Tasks</a>
+                <a href="#add-task" class="hover:text-blue-300">Add Task</a>
+            </nav>
+
+            <img src="pk.jpg"
+                 alt="My Profile"
+                 class="w-9 h-9 rounded-full object-cover">
+        </div>
+    </header>
+
+    <!-- MAIN CONTAINER -->
+    <main class="max-w-7xl w-[94%] mx-auto my-8">
+
+        <!-- WELCOME -->
+        <section id="dashboard"
+                 class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 mb-8">
+
+            <div>
+                <h2 class="text-2xl font-bold">My Dashboard</h2>
+                <p class="text-slate-500 mt-1">
+                    Welcome back! Here is your task overview.
+                </p>
+            </div>
+
+            <p class="text-slate-500">Today's Tasks</p>
+        </section>
+
+        <!-- SUMMARY CARDS -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-8">
+
+            <article class="bg-white p-6 rounded-xl shadow-sm">
+                <h3 class="text-slate-500">Total Tasks</h3>
+                <p class="text-3xl font-bold text-blue-600 mt-3">12</p>
+            </article>
+
+            <article class="bg-white p-6 rounded-xl shadow-sm">
+                <h3 class="text-slate-500">In Progress</h3>
+                <p class="text-3xl font-bold text-yellow-500 mt-3">5</p>
+            </article>
+
+            <article class="bg-white p-6 rounded-xl shadow-sm">
+                <h3 class="text-slate-500">Completed</h3>
+                <p class="text-3xl font-bold text-green-600 mt-3">4</p>
+            </article>
+
+            <article class="bg-white p-6 rounded-xl shadow-sm">
+                <h3 class="text-slate-500">Pending</h3>
+                <p class="text-3xl font-bold text-red-500 mt-3">3</p>
+            </article>
+
+        </section>
+
+        <!-- TASK TABLE -->
+        <section id="tasks" class="bg-white p-6 rounded-xl shadow-sm mb-8">
+
+            <h2 class="text-xl font-bold mb-5">My Tasks</h2>
+
+            <div class="overflow-x-auto">
+                <table class="w-full min-w-[600px] text-left">
+                    <thead class="bg-blue-50">
+                        <tr>
+                            <th class="p-4">Task Name</th>
+                            <th class="p-4">Priority</th>
+                            <th class="p-4">Due Date</th>
+                            <th class="p-4">Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr class="border-b">
+                            <td class="p-4">Learn HTML</td>
+                            <td class="p-4">High</td>
+                            <td class="p-4">Dec 18</td>
+                            <td class="p-4 text-green-600">Completed</td>
+                        </tr>
+
+                        <tr class="border-b">
+                            <td class="p-4">Learn CSS</td>
+                            <td class="p-4">Medium</td>
+                            <td class="p-4">Dec 20</td>
+                            <td class="p-4 text-yellow-600">In Progress</td>
+                        </tr>
+
+                        <tr class="border-b">
+                            <td class="p-4">Practice Flexbox</td>
+                            <td class="p-4">High</td>
+                            <td class="p-4">Dec 22</td>
+                            <td class="p-4 text-red-600">Pending</td>
+                        </tr>
+
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ADD TASK FORM -->
+        <section id="add-task" class="bg-white p-6 rounded-xl shadow-sm">
+
+            <h2 class="text-xl font-bold mb-5">Add New Task</h2>
+
+            <form class="space-y-4">
+
+                <div>
+                    <label class="block font-semibold mb-2">Task Name</label>
+                    <input type="text"
+                           placeholder="Enter task name"
+                           required
+                           class="w-full border border-slate-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>
+
+                <div>
+                    <label class="block font-semibold mb-2">Priority</label>
+                    <select required
+                            class="w-full border border-slate-300 rounded-lg p-3">
+                        <option>High</option>
+                        <option>Medium</option>
+                        <option>Low</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block font-semibold mb-2">Due Date</label>
+                    <input type="date"
+                           required
+                           class="w-full border border-slate-300 rounded-lg p-3">
+                </div>
+
+                <button type="submit"
+                        class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">
+                    Add Task
+                </button>
+
+                <button type="reset"
+                        class="bg-slate-500 text-white px-6 py-3 rounded-lg hover:bg-slate-600 transition">
+                    Reset
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-blue-950 text-white text-center p-5 mt-10">
+        <p>&copy; 2026 TaskFlow. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
