@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Day 06 - JavaScript Task Logic</title>
+    <style>
+      :root {
+        font-family: system-ui, sans-serif;
+        color: #172033;
+        background: #eef2ff;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+      }
+
+      main {
+        max-width: 720px;
+        margin: 40px auto;
+        padding: 24px;
+        background: white;
+        border-radius: 16px;
+        box-shadow: 0 12px 32px rgb(35 43 74 / 12%);
+      }
+
+      form,
+      .actions {
+        display: flex;
+        gap: 12px;
+      }
+
+      form {
+        align-items: center;
+        margin: 20px 0;
+      }
+
+      input,
+      select,
+      button {
+        font: inherit;
+        padding: 10px 12px;
+        border: 1px solid #bdc7df;
+        border-radius: 8px;
+      }
+
+      input {
+        flex: 1;
+      }
+
+      button {
+        cursor: pointer;
+        background: #4f46e5;
+        color: white;
+        border-color: #4f46e5;
+      }
+
+      button.secondary {
+        background: white;
+        color: #4f46e5;
+      }
+
+      #result {
+        min-height: 24px;
+        padding: 12px;
+        border-radius: 8px;
+        background: #f8fafc;
+      }
+
+      .error {
+        color: #b91c1c;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Day 06: Task priority and status</h1>
+      <p>Use the form or open the browser console to inspect the guided examples.</p>
+
+      <form id="task-form">
+        <input id="task-title" type="text" placeholder="Task title" />
+        <select id="task-status" aria-label="Task status">
+          <option value="todo">Todo</option>
+          <option value="in-progress">In progress</option>
+          <option value="done">Done</option>
+        </select>
+        <button type="submit">Check task</button>
+      </form>
+
+      <div class="actions">
+        <button id="run-examples" class="secondary" type="button">Run console examples</button>
+      </div>
+
+      <p id="result" role="status" aria-live="polite"></p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
